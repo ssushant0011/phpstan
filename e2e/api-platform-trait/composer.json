@@ -1,6 +1,6 @@
 {
 	"require": {
-		"api-platform/core": "^2.6",
+		"api-platform/core": "^4.3",
 		"phpstan/phpstan": "^1.4",
 		"symfony/framework-bundle": "^5.4",
 		"phpunit/phpunit": "^9.5",
